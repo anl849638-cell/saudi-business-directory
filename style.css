@@ -1,0 +1,35 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+#search {
+    padding: 10px;
+    width: 100%;
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+.business-card {
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+#alphabet-nav {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.letter {
+    display: inline-block;
+    margin: 0 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#category-filter, #city-filter {
+    padding: 5px;
+    margin: 5px;
+}

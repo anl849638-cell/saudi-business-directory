@@ -1,0 +1,8 @@
+[
+  { "name": "Al Baik", "category": "Restaurant", "city": "Jeddah" },
+  { "name": "Jarir Bookstore", "category": "Retail", "city": "Riyadh" },
+  { "name": "Tamimi Markets", "category": "Supermarket", "city": "Khobar" },
+  { "name": "Extra Electronics", "category": "Electronics", "city": "Riyadh" },
+  { "name": "Almarai", "category": "Food & Beverage", "city": "Riyadh" },
+  { "name": "Al Hokair Hotels", "category": "Hospitality", "city": "Jeddah" }
+]
